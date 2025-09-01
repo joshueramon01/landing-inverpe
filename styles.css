@@ -5,6 +5,16 @@ body {
   color: #333;
 }
 
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  header {
+    padding: 1rem;
+  }
+}
+
 header {
   background: #eaf5ea;
   text-align: center;
